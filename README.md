@@ -11,8 +11,8 @@ The demo cannot save to disk: changes stay in the tab until you download the lay
 layouts and editing the code, run the full version ([Quick start](#quick-start)).
 
 > **Change the yard by asking.** The yard is one JSON file. Run the full version, tell a coding agent such as
-> Claude Code to "move the dining set under the pergola", and the yard on screen follows within about two seconds.
-> [AGENTS.md](AGENTS.md) is the guide the agent reads.
+> Claude Code to "move the dining set under the pergola". Once the agent saves the layout file, the yard on screen
+> updates within about two seconds. [AGENTS.md](AGENTS.md) is the guide for agents.
 
 | Seen from above | The plan view, where you change things |
 |---|---|
