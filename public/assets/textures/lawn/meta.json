@@ -1,0 +1,26 @@
+{
+  "name": "lawn",
+  "sizes": [
+    "2k",
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 5,
+  "sourceMetres": null,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "colorMeanSRGB": [
+    93,
+    128,
+    46
+  ],
+  "source": "ambientCG Grass005",
+  "url": "https://ambientcg.com/a/Grass005",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

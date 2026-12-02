@@ -1,0 +1,28 @@
+[
+  {
+    "name": "kloofendal_48d_partly_cloudy_puresky",
+    "kind": "hdri",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky",
+    "license": "CC0 1.0",
+    "author": "Greg Zaal (original), Jarod Guest (sky edits)",
+    "usedFor": "Daytime image-based lighting and sky background",
+    "files": [
+      "assets/hdri/day_1k.hdr",
+      "assets/hdri/day_sky.webp"
+    ]
+  },
+  {
+    "name": "hilly_terrain_01_puresky",
+    "kind": "hdri",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/hilly_terrain_01_puresky",
+    "license": "CC0 1.0",
+    "author": "Sergej Majboroda (original), Jarod Guest (sky edits)",
+    "usedFor": "Golden-hour image-based lighting and sky background",
+    "files": [
+      "assets/hdri/golden_1k.hdr",
+      "assets/hdri/golden_sky.webp"
+    ]
+  }
+]

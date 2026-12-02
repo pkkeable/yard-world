@@ -1,0 +1,29 @@
+{
+  "name": "wood_cedar",
+  "sizes": [
+    "2k",
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 2.6,
+  "sourceMetres": 0.8,
+  "grain": "U",
+  "rotated90": true,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "roughnessMean": 0.48,
+  "colorMeanSRGB": [
+    176,
+    115,
+    64
+  ],
+  "source": "ambientCG Wood092",
+  "url": "https://ambientcg.com/a/Wood092",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

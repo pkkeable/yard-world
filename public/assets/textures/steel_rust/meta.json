@@ -1,0 +1,28 @@
+{
+  "name": "steel_rust",
+  "sizes": [
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 2.5,
+  "sourceMetres": null,
+  "grain": "faint streaks along V",
+  "rotated90": false,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "roughnessMean": 0.81,
+  "colorMeanSRGB": [
+    138,
+    76,
+    36
+  ],
+  "source": "ambientCG Rust010",
+  "url": "https://ambientcg.com/a/Rust010",
+  "license": "CC0 1.0",
+  "colorGraded": false
+}

@@ -1,0 +1,40 @@
+{
+  "name": "yard-world",
+  "version": "0.1.0",
+  "description": "A walkable, editable 3D backyard in the browser. Realistic rendering that stays fast on integrated graphics; each yard is one JSON file.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "dev": "npm run assets:index && vite",
+    "build": "npm run assets:index && npm run schema && npm run validate && vite build",
+    "build:demo": "npm run assets:index && npm run schema && npm run validate && vite build --mode demo",
+    "preview": "vite preview",
+    "assets:index": "node scripts/build-asset-index.mjs",
+    "validate": "node scripts/validate-layout.mjs",
+    "schema": "node scripts/make-schema.mjs",
+    "credits": "node scripts/build-credits.mjs",
+    "shots": "node scripts/screenshots.mjs",
+    "pictures": "node scripts/readme-pictures.mjs",
+    "test": "npm run validate && playwright test",
+    "test:clean-clone": "bash scripts/clean-clone-test.sh"
+  },
+  "dependencies": {
+    "n8ao": "^2.1.0",
+    "postprocessing": "^6.39.6",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "@playwright/test": "^1.65.1",
+    "ajv": "^8.20.0",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.5",
+    "vite": "^8.4.0"
+  }
+}

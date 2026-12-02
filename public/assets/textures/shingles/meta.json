@@ -1,0 +1,29 @@
+{
+  "name": "shingles",
+  "sizes": [
+    "2k",
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 8,
+  "sourceMetres": null,
+  "grain": "U (courses run along U; 16 courses and 10 tabs per tile)",
+  "rotated90": false,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "roughnessMean": 0.68,
+  "colorMeanSRGB": [
+    119,
+    119,
+    117
+  ],
+  "source": "TextureCan rooftop_0010",
+  "url": "https://www.texturecan.com/details/560/",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

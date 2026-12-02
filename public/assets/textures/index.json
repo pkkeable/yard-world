@@ -1,0 +1,176 @@
+{
+ "sets": {
+  "composite_gray": {
+   "sizes": [
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "concrete": {
+   "sizes": [
+    "2k",
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "concrete_precast": {
+   "sizes": [
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "flagstone": {
+   "sizes": [
+    "2k",
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "lawn": {
+   "sizes": [
+    "2k",
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "metal_dark": {
+   "sizes": [
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "mulch_black": {
+   "sizes": [
+    "2k",
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "painted_wall": {
+   "sizes": [
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "pea_gravel": {
+   "sizes": [
+    "2k",
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "shingles": {
+   "sizes": [
+    "2k",
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "siding": {
+   "sizes": [
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "soil": {
+   "sizes": [
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "steel_rust": {
+   "sizes": [
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "wood_cedar": {
+   "sizes": [
+    "2k",
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  },
+  "wood_weathered": {
+   "sizes": [
+    "1k"
+   ],
+   "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+   }
+  }
+ }
+}

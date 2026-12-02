@@ -1,0 +1,29 @@
+{
+  "_about": [
+    "The smallest useful layout: a made-up 30 x 20 ft yard. Copy it to start your own.",
+    "Units are feet. x: left fence -> right; z: house back wall -> back fence. See AGENTS.md."
+  ],
+  "version": 1,
+  "units": "feet",
+  "yard": { "width": 30, "depth": 20, "ground": "lawn" },
+  "site": { "northToward": "back", "latitude": 40, "month": 7, "day": 1, "time": 11 },
+  "pieces": [
+    { "id": "house", "type": "house", "label": "House", "x": 15, "z": 0, "width": 24, "depth": 24, "wallHeight": 9, "openings": [{ "kind": "door", "x": 15, "width": 3, "height": 6.8 }, { "kind": "window", "x": 8, "width": 3.5, "height": 4, "sill": 3 }, { "kind": "window", "x": 22, "width": 3.5, "height": 4, "sill": 3 }], "locked": true },
+    { "id": "fence-left", "type": "fence", "side": "left", "style": "cedar_slat", "height": 6, "pastHouse": 6, "locked": true },
+    { "id": "fence-right", "type": "fence", "side": "right", "style": "cedar_slat", "height": 6, "pastHouse": 6, "locked": true },
+    { "id": "fence-back", "type": "fence", "side": "back", "style": "cedar_slat", "height": 6, "locked": true },
+    { "id": "deck", "type": "slab", "label": "Small deck", "x": 15, "z": 4, "width": 10, "depth": 8, "height": 0.5, "material": "wood_cedar" },
+    { "id": "lounger", "type": "sun_lounger", "label": "Sun lounger", "parent": "deck", "x": 0, "z": 0.2, "rot": 0 },
+    { "id": "paver-1", "type": "slab", "label": "Paver", "x": 15, "z": 10, "width": 2, "depth": 2, "height": 0.12, "material": "concrete" },
+    { "id": "paver-2", "type": "slab", "label": "Paver", "x": 15, "z": 13, "width": 2, "depth": 2, "height": 0.12, "material": "concrete" }
+  ],
+  "beds": [
+    { "id": "bed-back", "label": "Back bed", "material": "mulch_black", "edging": true, "points": [[0, 20, "corner"], [0, 15.5, "corner"], [7, 16.4], [15, 15.2], [23, 16.4], [30, 15.5, "corner"], [30, 20, "corner"]] }
+  ],
+  "plants": [
+    { "id": "tree-1", "species": "serviceberry", "x": 4, "z": 17.6, "height": 12 },
+    { "id": "grass-1", "species": "karl_foerster_grass", "x": 12, "z": 18, "height": 4.5 },
+    { "id": "lavender-1", "species": "lavender", "x": 18, "z": 17.6, "height": 2 },
+    { "id": "pine-1", "species": "mugo_pine", "x": 25, "z": 18, "height": 2.2 }
+  ]
+}

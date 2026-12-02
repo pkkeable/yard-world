@@ -1,0 +1,25 @@
+{
+  "name": "soil",
+  "sizes": [
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 4.5,
+  "sourceMetres": 1.4,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "colorMeanSRGB": [
+    59,
+    48,
+    42
+  ],
+  "source": "ambientCG Ground048",
+  "url": "https://ambientcg.com/a/Ground048",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

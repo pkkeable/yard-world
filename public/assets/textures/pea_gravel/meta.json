@@ -1,0 +1,26 @@
+{
+  "name": "pea_gravel",
+  "sizes": [
+    "2k",
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 1.5,
+  "sourceMetres": 0.5,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "colorMeanSRGB": [
+    152,
+    146,
+    137
+  ],
+  "source": "ambientCG Rocks022",
+  "url": "https://ambientcg.com/a/Rocks022",
+  "license": "CC0 1.0",
+  "colorGraded": false
+}

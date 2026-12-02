@@ -1,0 +1,26 @@
+{
+  "name": "mulch_black",
+  "sizes": [
+    "2k",
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 5.25,
+  "sourceMetres": 1.6,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "colorMeanSRGB": [
+    43,
+    40,
+    37
+  ],
+  "source": "ambientCG WoodChips003",
+  "url": "https://ambientcg.com/a/WoodChips003",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

@@ -1,0 +1,42 @@
+{
+  "skies": [
+    {
+      "id": "day",
+      "source": "kloofendal_48d_partly_cloudy_puresky",
+      "files": {
+        "hdr1k": "day_1k.hdr",
+        "sky": "day_sky.webp"
+      },
+      "sunU": 0.5952,
+      "sunV": 0.766,
+      "sunElevationDeg": 47.9,
+      "crop": [
+        0.4375,
+        1
+      ],
+      "exposure": 2.27,
+      "clamp": 6,
+      "envIntensity": 1,
+      "description": "Early-afternoon blue sky with scattered soft cumulus; high sun at the edge of a cloud. Pure-sky HDRI (no ground)."
+    },
+    {
+      "id": "golden",
+      "source": "hilly_terrain_01_puresky",
+      "files": {
+        "hdr1k": "golden_1k.hdr",
+        "sky": "golden_sky.webp"
+      },
+      "sunU": 0.5997,
+      "sunV": 0.5633,
+      "sunElevationDeg": 11.4,
+      "crop": [
+        0.4375,
+        1
+      ],
+      "exposure": 1.16,
+      "clamp": 7,
+      "envIntensity": 1,
+      "description": "Golden hour: low warm sun in light haze with thin cirrus wisps, teal-blue sky above. Pure-sky HDRI (no ground)."
+    }
+  ]
+}

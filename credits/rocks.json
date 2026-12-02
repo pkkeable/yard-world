@@ -1,0 +1,50 @@
+[
+  {
+    "name": "boulder_a",
+    "kind": "model",
+    "source": "Poly Haven",
+    "title": "Namaqualand Boulder 05",
+    "url": "https://polyhaven.com/a/namaqualand_boulder_05",
+    "license": "CC0 1.0",
+    "author": "Jenelle van Heerden, Dario Barresi",
+    "usedFor": "Natural landscape boulder in the mulch beds (buff / pale tan, long low rounded boulder with a pitted weathered face)",
+    "modified": "one rock kept, simplified 89618 -> 2960 triangles, rescaled so the long axis is 1 unit, textures re-encoded as 1024 WebP",
+    "triangles": 2960,
+    "heightToWidth": 0.335,
+    "files": [
+      "assets/models/boulder_a.glb"
+    ]
+  },
+  {
+    "name": "boulder_b",
+    "kind": "model",
+    "source": "Poly Haven",
+    "title": "Namaqualand Boulders 01",
+    "url": "https://polyhaven.com/a/namaqualand_boulders_01",
+    "license": "CC0 1.0",
+    "author": "Greg Zaal, Jenelle van Heerden",
+    "usedFor": "Natural landscape boulder in the mulch beds (warm tan-brown, smooth water-rounded egg-shaped fieldstone)",
+    "modified": "one rock kept, simplified 16058 -> 2958 triangles, rescaled so the long axis is 1 unit, textures re-encoded as 1024 WebP",
+    "triangles": 2958,
+    "heightToWidth": 0.416,
+    "files": [
+      "assets/models/boulder_b.glb"
+    ]
+  },
+  {
+    "name": "boulder_c",
+    "kind": "model",
+    "source": "Poly Haven",
+    "title": "Moon Rock 02",
+    "url": "https://polyhaven.com/a/moon_rock_02",
+    "license": "CC0 1.0",
+    "author": "Rico Cilliers, Greg Zaal, Jenelle van Heerden",
+    "usedFor": "Natural landscape boulder in the mulch beds (light warm grey, tall chunky boulder with rounded-off facets)",
+    "modified": "one rock kept, simplified 3304 -> 2960 triangles, rescaled so the long axis is 1 unit, textures re-encoded as 1024 WebP",
+    "triangles": 2960,
+    "heightToWidth": 0.74,
+    "files": [
+      "assets/models/boulder_c.glb"
+    ]
+  }
+]

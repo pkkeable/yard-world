@@ -1,0 +1,26 @@
+{
+  "name": "concrete",
+  "sizes": [
+    "2k",
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 6.5,
+  "sourceMetres": 2,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "colorMeanSRGB": [
+    179,
+    172,
+    160
+  ],
+  "source": "Poly Haven brushed_concrete_03",
+  "url": "https://polyhaven.com/a/brushed_concrete_03",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

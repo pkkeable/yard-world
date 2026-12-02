@@ -1,0 +1,98 @@
+[
+  {
+    "name": "karl_foerster.glb",
+    "kind": "model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/grass_medium_01",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "usedFor": "Karl Foerster feather reed grass — stand-in: grass_medium_01: 24 seed stalks (tall a/b/c) scaled about 4.3x in height over 5 leafy tufts (mid b/c); plumes take the tan \"dry\" colour map.",
+    "files": [
+      "assets/models/karl_foerster.glb"
+    ]
+  },
+  {
+    "name": "echinacea.glb",
+    "kind": "model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/flower_gazania",
+    "license": "CC0 1.0",
+    "author": "James Ray Cock, Jenelle van Heerden",
+    "usedFor": "purple coneflower — stand-in: flower_gazania (plants g, h): its daisy heads re-shaped (domed centre, drooping rays) and re-coloured pink-purple / orange-brown, set on 15 code-built stems with gazania leaves.",
+    "files": [
+      "assets/models/echinacea.glb"
+    ]
+  },
+  {
+    "name": "hosta.glb",
+    "kind": "model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/calathea_orbifolia_01",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "usedFor": "hosta — stand-in: Calathea orbifolia (variants a, b, c): 1 + 5 plants arranged as a mound, lightened.",
+    "files": [
+      "assets/models/hosta.glb"
+    ]
+  },
+  {
+    "name": "coral_bells.glb",
+    "kind": "model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/celandine_01",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "usedFor": "coral bells (heuchera) — stand-in: Lesser celandine (rosettes a, b, e): 18 rosettes as a mound, atlas re-coloured from green to burgundy.",
+    "files": [
+      "assets/models/coral_bells.glb"
+    ]
+  },
+  {
+    "name": "clematis.glb",
+    "kind": "model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/periwinkle_plant",
+    "license": "CC0 1.0",
+    "author": "Amal Kumar",
+    "usedFor": "clematis on the trellises — stand-in: periwinkle_plant (sprigs 01-04): 15 leafy sprigs squashed to 26 % depth against the plane z = 0, 4 code-built twining stems, 26 periwinkle flowers turned to face +Z and re-coloured purple.",
+    "files": [
+      "assets/models/clematis.glb"
+    ]
+  },
+  {
+    "name": "lavender.glb",
+    "kind": "model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/grass_medium_01",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel, Rico Cilliers",
+    "usedFor": "lavender / catmint / salvia — stand-in: grass_medium_01: 10 fine-bladed tufts (mid b/c) tinted grey-green as the mound, 42 leafless seed stalks (tall a/b/c) as spikes with the plumes re-coloured violet.",
+    "files": [
+      "assets/models/lavender.glb"
+    ]
+  },
+  {
+    "name": "shrub_green.glb",
+    "kind": "model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/searsia_lucida",
+    "license": "CC0 1.0",
+    "author": "James Ray Cock, Jenelle van Heerden",
+    "usedFor": "filler: small leafy shrub",
+    "files": [
+      "assets/models/shrub_green.glb"
+    ]
+  },
+  {
+    "name": "shrub_flower.glb",
+    "kind": "model",
+    "source": "Poly Haven",
+    "url": "https://polyhaven.com/a/periwinkle_plant",
+    "license": "CC0 1.0",
+    "author": "Amal Kumar",
+    "usedFor": "filler: flowering shrub — stand-in: periwinkle_plant (Madagascar periwinkle, sprigs 01-04): 11 sprigs arranged as a rounded bush; yellowed leaves re-coloured green, flowers left pink.",
+    "files": [
+      "assets/models/shrub_flower.glb"
+    ]
+  }
+]

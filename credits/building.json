@@ -1,0 +1,171 @@
+[
+  {
+    "name": "wood_cedar",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Wood 092",
+    "url": "https://ambientcg.com/a/Wood092",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Gazebo posts, beams and braces, bench, planter boxes and trellis: smooth sawn cedar",
+    "tileFeet": 2.6,
+    "grain": "U",
+    "modified": "rotated 90 degrees so the grain runs horizontally; large light/dark patches very slightly evened out",
+    "files": [
+      "assets/textures/wood_cedar/arm_1k.webp",
+      "assets/textures/wood_cedar/arm_2k.webp",
+      "assets/textures/wood_cedar/color_1k.webp",
+      "assets/textures/wood_cedar/color_2k.webp",
+      "assets/textures/wood_cedar/normal_1k.webp",
+      "assets/textures/wood_cedar/normal_2k.webp"
+    ]
+  },
+  {
+    "name": "wood_weathered",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Wood 062",
+    "url": "https://ambientcg.com/a/Wood062",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Weathered grey-brown wood of the Adirondack chairs",
+    "tileFeet": 2,
+    "grain": "U",
+    "modified": "colour slightly lightened and greyed",
+    "files": [
+      "assets/textures/wood_weathered/arm_1k.webp",
+      "assets/textures/wood_weathered/color_1k.webp",
+      "assets/textures/wood_weathered/normal_1k.webp"
+    ]
+  },
+  {
+    "name": "shingles",
+    "kind": "texture",
+    "source": "TextureCan",
+    "title": "Square Asphalt Rooftop Texture (Rooftop 0010)",
+    "url": "https://www.texturecan.com/details/560/",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://www.texturecan.com/terms/",
+    "author": "TextureCan",
+    "usedFor": "Grey asphalt shingle roof of the house",
+    "tileFeet": 8,
+    "grain": "U (courses run along U; 16 courses and 10 tabs per tile)",
+    "modified": "colour lightened from dark to mid grey, desaturated, moss/dirt blotches evened out",
+    "files": [
+      "assets/textures/shingles/arm_1k.webp",
+      "assets/textures/shingles/arm_2k.webp",
+      "assets/textures/shingles/color_1k.webp",
+      "assets/textures/shingles/color_2k.webp",
+      "assets/textures/shingles/normal_1k.webp",
+      "assets/textures/shingles/normal_2k.webp"
+    ]
+  },
+  {
+    "name": "siding",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Wood 048",
+    "url": "https://ambientcg.com/a/Wood048",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Painted lap siding of the house (courses are geometry; code tints it grey)",
+    "tileFeet": 3,
+    "grain": "U",
+    "modified": "colour reduced to a near-white neutral with only a faint trace of the grain, as a paint coat",
+    "files": [
+      "assets/textures/siding/arm_1k.webp",
+      "assets/textures/siding/color_1k.webp",
+      "assets/textures/siding/normal_1k.webp"
+    ]
+  },
+  {
+    "name": "concrete_precast",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Concrete 015",
+    "url": "https://ambientcg.com/a/Concrete015",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Smooth precast concrete wall panels and posts",
+    "tileFeet": 6.5,
+    "grain": "none",
+    "modified": "colour lightened from dark blue-grey to a clean light grey and evened out",
+    "files": [
+      "assets/textures/concrete_precast/arm_1k.webp",
+      "assets/textures/concrete_precast/color_1k.webp",
+      "assets/textures/concrete_precast/normal_1k.webp"
+    ]
+  },
+  {
+    "name": "painted_wall",
+    "kind": "texture",
+    "source": "Poly Haven",
+    "title": "Beige Wall 001",
+    "url": "https://polyhaven.com/a/beige_wall_001",
+    "license": "CC0 1.0",
+    "author": "Dimitrios Savva, Rico Cilliers",
+    "usedFor": "Smoothly painted face of the precast wall (normal + roughness under the mural painted in code)",
+    "tileFeet": 9.8,
+    "grain": "none",
+    "modified": "colour neutralised from beige to near-white so the mural colour can be multiplied over it",
+    "files": [
+      "assets/textures/painted_wall/arm_1k.webp",
+      "assets/textures/painted_wall/color_1k.webp",
+      "assets/textures/painted_wall/normal_1k.webp"
+    ]
+  },
+  {
+    "name": "steel_rust",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Rust 010",
+    "url": "https://ambientcg.com/a/Rust010",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Weathered corten steel fire bowl",
+    "tileFeet": 2.5,
+    "grain": "faint streaks along V",
+    "modified": "none (resized and re-encoded only)",
+    "files": [
+      "assets/textures/steel_rust/arm_1k.webp",
+      "assets/textures/steel_rust/color_1k.webp",
+      "assets/textures/steel_rust/normal_1k.webp"
+    ]
+  },
+  {
+    "name": "metal_dark",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Metal 027",
+    "url": "https://ambientcg.com/a/Metal027",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Dark powder-coated sheet metal of the gazebo roof (standing seams are geometry)",
+    "tileFeet": 3,
+    "grain": "none",
+    "modified": "colour lifted from near-black blue to a neutral dark grey so code can tint it; metalness packed as 0 (paint film)",
+    "files": [
+      "assets/textures/metal_dark/arm_1k.webp",
+      "assets/textures/metal_dark/color_1k.webp",
+      "assets/textures/metal_dark/normal_1k.webp"
+    ]
+  },
+  {
+    "name": "composite_gray",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Wood 049",
+    "url": "https://ambientcg.com/a/Wood049",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Grey composite decking boards of the steps / landing (board gaps are geometry)",
+    "tileFeet": 2.6,
+    "grain": "U",
+    "modified": "brown brushed wood recoloured to a low-contrast mid grey (embossed composite board)",
+    "files": [
+      "assets/textures/composite_gray/arm_1k.webp",
+      "assets/textures/composite_gray/color_1k.webp",
+      "assets/textures/composite_gray/normal_1k.webp"
+    ]
+  }
+]

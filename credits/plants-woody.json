@@ -1,0 +1,50 @@
+[
+  {
+    "name": "serviceberry",
+    "kind": "model",
+    "source": "Poly Haven",
+    "title": "Tree Small 02",
+    "url": "https://polyhaven.com/a/tree_small_02",
+    "license": "CC0 1.0",
+    "author": "Rico Cilliers",
+    "usedFor": "Autumn Brilliance serviceberry (small deciduous tree, 15 ft)",
+    "modified": "trunk and branches simplified with meshopt; every leaf sprig / leaf replaced by one alpha-tested quad on a re-packed leaf atlas; 58 % of loose single leaves dropped, the rest enlarged 1.5x",
+    "triangles": 57065,
+    "bytes": 2015244,
+    "files": [
+      "assets/models/serviceberry.glb"
+    ]
+  },
+  {
+    "name": "juniper",
+    "kind": "model",
+    "source": "Poly Haven",
+    "title": "Moss 01",
+    "url": "https://polyhaven.com/a/moss_01",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel",
+    "usedFor": "Taylor juniper (columnar conifer, 9 ft x 2.75 ft)",
+    "modified": "NOT a model of a juniper: assembled by the script from the moss frond cards of this asset (enlarged about 6x, re-coloured blue-green) scattered over a tapering column with a dark core; baked occlusion in vertex colours",
+    "triangles": 13780,
+    "bytes": 588760,
+    "files": [
+      "assets/models/juniper.glb"
+    ]
+  },
+  {
+    "name": "mugo_pine",
+    "kind": "model",
+    "source": "Poly Haven",
+    "title": "Wild Rooibos Bush",
+    "url": "https://polyhaven.com/a/wild_rooibos_bush",
+    "license": "CC0 1.0",
+    "author": "James Ray Cock, Jenelle van Heerden",
+    "usedFor": "Dwarf mugo pine (needle mound, 2.2 ft x 3.4 ft)",
+    "modified": "stand-in, not a pine: four overlapped copies of three variants of this needle-leaved shrub, sunk 0.2 m, needles re-coloured olive -> pine green, 1150 extra needle fans and a dark core added inside, wood simplified, baked occlusion in vertex colours",
+    "triangles": 14236,
+    "bytes": 650572,
+    "files": [
+      "assets/models/mugo_pine.glb"
+    ]
+  }
+]

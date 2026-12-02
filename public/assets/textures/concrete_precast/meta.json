@@ -1,0 +1,28 @@
+{
+  "name": "concrete_precast",
+  "sizes": [
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 6.5,
+  "sourceMetres": null,
+  "grain": "none",
+  "rotated90": false,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "roughnessMean": 0.74,
+  "colorMeanSRGB": [
+    184,
+    184,
+    183
+  ],
+  "source": "ambientCG Concrete015",
+  "url": "https://ambientcg.com/a/Concrete015",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

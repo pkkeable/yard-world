@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# written while the app runs
+backups/
+*.json.tmp
+
+# written by the tests, the screenshot script and the asset scripts
+test-results/
+screenshots/
+playwright-report/
+.cache/

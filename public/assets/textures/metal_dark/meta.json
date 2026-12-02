@@ -1,0 +1,28 @@
+{
+  "name": "metal_dark",
+  "sizes": [
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 3,
+  "sourceMetres": null,
+  "grain": "none",
+  "rotated90": false,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "roughnessMean": 0.65,
+  "colorMeanSRGB": [
+    70,
+    70,
+    73
+  ],
+  "source": "ambientCG Metal027",
+  "url": "https://ambientcg.com/a/Metal027",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

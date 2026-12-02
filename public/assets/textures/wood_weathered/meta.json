@@ -1,0 +1,28 @@
+{
+  "name": "wood_weathered",
+  "sizes": [
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 2,
+  "sourceMetres": null,
+  "grain": "U",
+  "rotated90": false,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "roughnessMean": 0.68,
+  "colorMeanSRGB": [
+    120,
+    105,
+    97
+  ],
+  "source": "ambientCG Wood062",
+  "url": "https://ambientcg.com/a/Wood062",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

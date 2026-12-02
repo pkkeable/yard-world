@@ -1,0 +1,28 @@
+{
+  "name": "composite_gray",
+  "sizes": [
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 2.6,
+  "sourceMetres": 0.8,
+  "grain": "U",
+  "rotated90": false,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "roughnessMean": 0.5,
+  "colorMeanSRGB": [
+    143,
+    142,
+    141
+  ],
+  "source": "ambientCG Wood049",
+  "url": "https://ambientcg.com/a/Wood049",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}

@@ -1,0 +1,119 @@
+[
+  {
+    "name": "flagstone",
+    "kind": "texture",
+    "source": "Poly Haven",
+    "title": "Worn Rock Natural 01",
+    "url": "https://polyhaven.com/a/worn_rock_natural_01",
+    "license": "CC0 1.0",
+    "author": "Rob Tuytel, Dimitrios Savva",
+    "usedFor": "Natural face of the buff sandstone flagstones (patio and stepping stones); stone outlines are cut in code",
+    "tileFeet": 6.5,
+    "modified": "colour lightened to a pale buff and a few yellow lichen dots recoloured to the surrounding stone",
+    "files": [
+      "assets/textures/flagstone/arm_1k.webp",
+      "assets/textures/flagstone/arm_2k.webp",
+      "assets/textures/flagstone/color_1k.webp",
+      "assets/textures/flagstone/color_2k.webp",
+      "assets/textures/flagstone/normal_1k.webp",
+      "assets/textures/flagstone/normal_2k.webp"
+    ]
+  },
+  {
+    "name": "pea_gravel",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Rocks 022",
+    "url": "https://ambientcg.com/a/Rocks022",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Pea gravel between and around the flagstones of the fire-bowl patio",
+    "tileFeet": 1.5,
+    "modified": "none (resized and re-encoded only)",
+    "files": [
+      "assets/textures/pea_gravel/arm_1k.webp",
+      "assets/textures/pea_gravel/arm_2k.webp",
+      "assets/textures/pea_gravel/color_1k.webp",
+      "assets/textures/pea_gravel/color_2k.webp",
+      "assets/textures/pea_gravel/normal_1k.webp",
+      "assets/textures/pea_gravel/normal_2k.webp"
+    ]
+  },
+  {
+    "name": "mulch_black",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Wood Chips 003",
+    "url": "https://ambientcg.com/a/WoodChips003",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Continuous black dyed mulch in every planting bed",
+    "tileFeet": 5.25,
+    "modified": "colour desaturated and darkened to read as black dyed mulch",
+    "files": [
+      "assets/textures/mulch_black/arm_1k.webp",
+      "assets/textures/mulch_black/arm_2k.webp",
+      "assets/textures/mulch_black/color_1k.webp",
+      "assets/textures/mulch_black/color_2k.webp",
+      "assets/textures/mulch_black/normal_1k.webp",
+      "assets/textures/mulch_black/normal_2k.webp"
+    ]
+  },
+  {
+    "name": "concrete",
+    "kind": "texture",
+    "source": "Poly Haven",
+    "title": "Brushed Concrete 03",
+    "url": "https://polyhaven.com/a/brushed_concrete_03",
+    "license": "CC0 1.0",
+    "author": "Amal Kumar",
+    "usedFor": "Broom-finished concrete of patio slabs and the pool deck",
+    "tileFeet": 6.5,
+    "modified": "colour desaturated and lightened from brown to light grey",
+    "files": [
+      "assets/textures/concrete/arm_1k.webp",
+      "assets/textures/concrete/arm_2k.webp",
+      "assets/textures/concrete/color_1k.webp",
+      "assets/textures/concrete/color_2k.webp",
+      "assets/textures/concrete/normal_1k.webp",
+      "assets/textures/concrete/normal_2k.webp"
+    ]
+  },
+  {
+    "name": "lawn",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Grass 005",
+    "url": "https://ambientcg.com/a/Grass005",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Mown lawn",
+    "tileFeet": 5,
+    "modified": "colour very slightly evened out and shifted away from yellow",
+    "files": [
+      "assets/textures/lawn/arm_1k.webp",
+      "assets/textures/lawn/arm_2k.webp",
+      "assets/textures/lawn/color_1k.webp",
+      "assets/textures/lawn/color_2k.webp",
+      "assets/textures/lawn/normal_1k.webp",
+      "assets/textures/lawn/normal_2k.webp"
+    ]
+  },
+  {
+    "name": "soil",
+    "kind": "texture",
+    "source": "ambientCG",
+    "title": "Ground 048",
+    "url": "https://ambientcg.com/a/Ground048",
+    "license": "CC0 1.0",
+    "author": "ambientCG (Lennart Demes)",
+    "usedFor": "Dark planting soil inside the planter boxes",
+    "tileFeet": 4.5,
+    "modified": "colour darkened and slightly desaturated",
+    "files": [
+      "assets/textures/soil/arm_1k.webp",
+      "assets/textures/soil/color_1k.webp",
+      "assets/textures/soil/normal_1k.webp"
+    ]
+  }
+]

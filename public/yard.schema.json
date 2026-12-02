@@ -1,0 +1,911 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "yard.schema.json",
+  "title": "Backyard layout",
+  "description": "The whole yard. Units are feet. x: left fence -> right; z: house back wall -> back fence; y up. See AGENTS.md.",
+  "type": "object",
+  "required": [
+    "yard",
+    "pieces",
+    "beds",
+    "plants"
+  ],
+  "properties": {
+    "_about": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Notes for people; ignored by the app"
+    },
+    "version": {
+      "type": "integer"
+    },
+    "units": {
+      "const": "feet"
+    },
+    "yard": {
+      "type": "object",
+      "required": [
+        "width",
+        "depth"
+      ],
+      "properties": {
+        "width": {
+          "type": "number",
+          "description": "Left fence to right fence (feet)",
+          "exclusiveMinimum": 0
+        },
+        "depth": {
+          "type": "number",
+          "description": "House back wall to back fence (feet)",
+          "exclusiveMinimum": 0
+        },
+        "ground": {
+          "type": "string"
+        },
+        "est": {
+          "description": "Marks estimated numbers: true = all of this item; a list = only those fields. Remove when measured.",
+          "oneOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "site": {
+      "type": "object",
+      "properties": {
+        "northToward": {
+          "enum": [
+            "house",
+            "right",
+            "back",
+            "left"
+          ],
+          "description": "Which way north is"
+        },
+        "northOffsetDeg": {
+          "type": "number",
+          "description": "Fine turn of north, degrees clockwise seen from above"
+        },
+        "latitude": {
+          "type": "number"
+        },
+        "month": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "day": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 31
+        },
+        "time": {
+          "type": "number",
+          "description": "Clock time the app opens at, hours (14.5 = 2:30 pm)"
+        },
+        "solarNoon": {
+          "type": "number",
+          "description": "Clock time when the sun is highest (about 13 in summer)"
+        },
+        "est": {
+          "description": "Marks estimated numbers: true = all of this item; a list = only those fields. Remove when measured.",
+          "oneOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "pieces": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "type"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "description": "Unique name, lower case with dashes"
+          },
+          "label": {
+            "type": "string",
+            "description": "Plain-words name shown in the app"
+          },
+          "x": {
+            "type": "number",
+            "description": "Centre, measured from the left fence toward the right (or from the parent's centre when \"parent\" is set) (feet)"
+          },
+          "z": {
+            "type": "number",
+            "description": "Centre, measured from the house back wall toward the back fence (or from the parent's centre) (feet)"
+          },
+          "rot": {
+            "type": "number",
+            "description": "Turn in degrees, counter-clockwise seen from above; 0 faces the back fence"
+          },
+          "parent": {
+            "type": "string",
+            "description": "Id of the thing this sits on; x, z and rot are then relative to it"
+          },
+          "locked": {
+            "type": "boolean",
+            "description": "true = cannot be dragged in the app"
+          },
+          "est": {
+            "description": "Marks estimated numbers: true = all of this item; a list = only those fields. Remove when measured.",
+            "oneOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          "type": {
+            "enum": [
+              "adirondack_chair",
+              "bench",
+              "boulder",
+              "dining_set",
+              "fence",
+              "fire_bowl",
+              "gazebo",
+              "house",
+              "path_light",
+              "patio_umbrella",
+              "pergola",
+              "planter_box",
+              "pool",
+              "raised_planter",
+              "round_patio",
+              "slab",
+              "stepping_stone",
+              "sun_lounger",
+              "trellis"
+            ],
+            "description": "Piece type: one module in src/pieces/types/"
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "adirondack_chair"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "color": {
+                  "type": "string",
+                  "description": "Optional paint colour, e.g. \"#2f5d50\""
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "bench"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Length of the seat (feet)"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "boulder"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "size": {
+                  "type": "number",
+                  "description": "Largest width (feet)"
+                },
+                "variant": {
+                  "enum": [
+                    "a",
+                    "b",
+                    "c"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "dining_set"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "seats": {
+                  "enum": [
+                    4,
+                    6,
+                    8
+                  ],
+                  "description": "Number of chairs"
+                },
+                "color": {
+                  "type": "string",
+                  "description": "Optional paint colour; leave out for bare wood"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "fence"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "side": {
+                  "enum": [
+                    "left",
+                    "right",
+                    "back"
+                  ],
+                  "description": "Which side of the yard"
+                },
+                "x1": {
+                  "type": "number",
+                  "description": "Start x (feet)"
+                },
+                "z1": {
+                  "type": "number",
+                  "description": "Start z (feet)"
+                },
+                "x2": {
+                  "type": "number",
+                  "description": "End x (feet)"
+                },
+                "z2": {
+                  "type": "number",
+                  "description": "End z (feet)"
+                },
+                "style": {
+                  "enum": [
+                    "white_vinyl",
+                    "cedar_slat",
+                    "mural_wall"
+                  ]
+                },
+                "height": {
+                  "type": "number",
+                  "description": "Height (feet)"
+                },
+                "pastHouse": {
+                  "type": "number",
+                  "description": "How far the side fence continues beside the house (feet)"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "fire_bowl"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "diameter": {
+                  "type": "number",
+                  "description": "Diameter (feet)"
+                },
+                "height": {
+                  "type": "number",
+                  "description": "Height (feet)"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "gazebo"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Post-to-post width (feet)"
+                },
+                "depth": {
+                  "type": "number",
+                  "description": "Post-to-post depth (feet)"
+                },
+                "roofOverhang": {
+                  "type": "number",
+                  "description": "Roof beyond the posts (feet)"
+                },
+                "postHeight": {
+                  "type": "number",
+                  "description": "Height to the beams (feet)"
+                },
+                "roofRise": {
+                  "type": "number",
+                  "description": "Height of the roof above the beams (feet)"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "house"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Width of the main back wall (feet)"
+                },
+                "depth": {
+                  "type": "number",
+                  "description": "Front-to-back depth of the house (feet)"
+                },
+                "wallHeight": {
+                  "type": "number",
+                  "description": "Height of the walls to the eaves (feet)"
+                },
+                "roofPitch": {
+                  "type": "number",
+                  "description": "Roof rise per foot of run (0.5 = 6 in 12)"
+                },
+                "eave": {
+                  "type": "number",
+                  "description": "Roof overhang (feet)"
+                },
+                "sidingColor": {
+                  "type": "string"
+                },
+                "trimColor": {
+                  "type": "string"
+                },
+                "roofColor": {
+                  "type": "string"
+                },
+                "bumpOut": {
+                  "type": "object",
+                  "description": "Gabled bump-out on the back wall. x is in yard coordinates.",
+                  "properties": {
+                    "x": {
+                      "type": "number",
+                      "description": "Centre (feet)"
+                    },
+                    "width": {
+                      "type": "number",
+                      "description": "Width (feet)"
+                    },
+                    "projection": {
+                      "type": "number",
+                      "description": "How far it sticks out toward the yard (feet)"
+                    }
+                  }
+                },
+                "openings": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "kind",
+                      "x"
+                    ],
+                    "properties": {
+                      "kind": {
+                        "enum": [
+                          "window",
+                          "sliding_door",
+                          "door"
+                        ]
+                      },
+                      "x": {
+                        "type": "number",
+                        "description": "Centre, yard coordinates (feet)"
+                      },
+                      "width": {
+                        "type": "number",
+                        "description": "Width (feet)"
+                      },
+                      "height": {
+                        "type": "number",
+                        "description": "Height (feet)"
+                      },
+                      "sill": {
+                        "type": "number",
+                        "description": "Height of the bottom edge above the ground (feet)"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "path_light"
+                }
+              }
+            },
+            "then": {
+              "properties": {}
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "patio_umbrella"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "diameter": {
+                  "type": "number",
+                  "description": "Width of the canopy (feet)"
+                },
+                "height": {
+                  "type": "number",
+                  "description": "Height to the top (feet)"
+                },
+                "color": {
+                  "type": "string",
+                  "description": "Canopy colour, e.g. \"#e9e6df\""
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "pergola"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Post-to-post width (feet)"
+                },
+                "depth": {
+                  "type": "number",
+                  "description": "Post-to-post depth (feet)"
+                },
+                "height": {
+                  "type": "number",
+                  "description": "Headroom under the beams (feet)"
+                },
+                "overhang": {
+                  "type": "number",
+                  "description": "How far the rafters reach past the posts (feet)"
+                },
+                "color": {
+                  "type": "string",
+                  "description": "Optional paint or stain colour, e.g. \"#2b2d30\"; leave out for bare cedar"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "planter_box"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Width (feet)"
+                },
+                "depth": {
+                  "type": "number",
+                  "description": "Depth (feet)"
+                },
+                "height": {
+                  "type": "number",
+                  "description": "Height (feet)"
+                },
+                "flowers": {
+                  "type": "string",
+                  "description": "Flower colour: yellow, red, purple, white or pink"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "pool"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Length of the water (feet)"
+                },
+                "depth": {
+                  "type": "number",
+                  "description": "Width of the water (feet)"
+                },
+                "waterDepth": {
+                  "type": "number",
+                  "description": "Depth of the water (feet)"
+                },
+                "corner": {
+                  "type": "number",
+                  "description": "Radius of the rounded corners (0 = square) (feet)"
+                },
+                "coping": {
+                  "type": "number",
+                  "description": "Width of the coping stones round the edge (feet)"
+                },
+                "deck": {
+                  "type": "number",
+                  "description": "Width of the paved deck round the coping (0 = none) (feet)"
+                },
+                "deckMaterial": {
+                  "type": "string",
+                  "description": "Material name for the deck, see src/engine/materials.js"
+                },
+                "steps": {
+                  "type": "boolean",
+                  "description": "Entry steps at the left end"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "raised_planter"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Length (feet)"
+                },
+                "depth": {
+                  "type": "number",
+                  "description": "Width (feet)"
+                },
+                "height": {
+                  "type": "number",
+                  "description": "Height (feet)"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "round_patio"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "diameter": {
+                  "type": "number",
+                  "description": "Diameter (feet)"
+                },
+                "gravelBorder": {
+                  "type": "number",
+                  "description": "Width of the gravel ring around the stones (feet)"
+                },
+                "seed": {
+                  "type": "integer",
+                  "description": "Change to get a different stone pattern"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "slab"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Width (along x before turning) (feet)"
+                },
+                "depth": {
+                  "type": "number",
+                  "description": "Depth (feet)"
+                },
+                "height": {
+                  "type": "number",
+                  "description": "Top above the lawn (feet)"
+                },
+                "material": {
+                  "type": "string",
+                  "description": "Material name, see src/engine/materials.js"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "stepping_stone"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Length (feet)"
+                },
+                "depth": {
+                  "type": "number",
+                  "description": "Width (feet)"
+                },
+                "seed": {
+                  "type": "integer",
+                  "description": "Change for a different stone shape"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "sun_lounger"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "color": {
+                  "type": "string",
+                  "description": "Cushion colour, e.g. \"#e9e6df\""
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "type": {
+                  "const": "trellis"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "width": {
+                  "type": "number",
+                  "description": "Width (feet)"
+                },
+                "height": {
+                  "type": "number",
+                  "description": "Height (feet)"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "beds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "points"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "description": "Unique name, lower case with dashes"
+          },
+          "label": {
+            "type": "string",
+            "description": "Plain-words name shown in the app"
+          },
+          "est": {
+            "description": "Marks estimated numbers: true = all of this item; a list = only those fields. Remove when measured.",
+            "oneOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          "material": {
+            "type": "string",
+            "description": "Ground material, normally mulch_black"
+          },
+          "edging": {
+            "type": "boolean",
+            "description": "Draw an edging strip along the curved edges"
+          },
+          "points": {
+            "type": "array",
+            "minItems": 3,
+            "description": "Closed outline. [x, z] = smooth curve through the point; [x, z, \"corner\"] = sharp corner (straight between two corners).",
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 3,
+              "prefixItems": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "number"
+                },
+                {
+                  "const": "corner"
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "plants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "species"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]*$",
+            "description": "Unique name, lower case with dashes"
+          },
+          "label": {
+            "type": "string",
+            "description": "Plain-words name shown in the app"
+          },
+          "x": {
+            "type": "number",
+            "description": "Centre, measured from the left fence toward the right (or from the parent's centre when \"parent\" is set) (feet)"
+          },
+          "z": {
+            "type": "number",
+            "description": "Centre, measured from the house back wall toward the back fence (or from the parent's centre) (feet)"
+          },
+          "rot": {
+            "type": "number",
+            "description": "Turn in degrees, counter-clockwise seen from above; 0 faces the back fence"
+          },
+          "parent": {
+            "type": "string",
+            "description": "Id of the thing this sits on; x, z and rot are then relative to it"
+          },
+          "locked": {
+            "type": "boolean",
+            "description": "true = cannot be dragged in the app"
+          },
+          "est": {
+            "description": "Marks estimated numbers: true = all of this item; a list = only those fields. Remove when measured.",
+            "oneOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            ]
+          },
+          "species": {
+            "enum": [
+              "clematis",
+              "coral_bells",
+              "echinacea",
+              "hosta",
+              "karl_foerster_grass",
+              "lavender",
+              "mugo_pine",
+              "serviceberry",
+              "shrub_flower",
+              "shrub_green",
+              "taylor_juniper"
+            ],
+            "description": "Plant species: one module in src/plants/species/"
+          },
+          "height": {
+            "type": "number",
+            "description": "Height of this plant (feet)"
+          },
+          "width": {
+            "type": "number",
+            "description": "Spread (optional; otherwise in proportion to the height) (feet)"
+          }
+        }
+      }
+    }
+  }
+}

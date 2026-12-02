@@ -1,0 +1,28 @@
+{
+  "name": "painted_wall",
+  "sizes": [
+    "1k"
+  ],
+  "maps": {
+    "color": true,
+    "normal": true,
+    "arm": true,
+    "alpha": false
+  },
+  "tileFeet": 9.8,
+  "sourceMetres": 3,
+  "grain": "none",
+  "rotated90": false,
+  "normalConvention": "OpenGL (+Y)",
+  "arm": "R=AO, G=roughness, B=metalness(0)",
+  "roughnessMean": 0.64,
+  "colorMeanSRGB": [
+    230,
+    228,
+    225
+  ],
+  "source": "Poly Haven beige_wall_001",
+  "url": "https://polyhaven.com/a/beige_wall_001",
+  "license": "CC0 1.0",
+  "colorGraded": true
+}
