@@ -10,6 +10,10 @@ it with real grass blades, soft shadows and ambient occlusion, and it stays fast
 The demo cannot save to disk: changes stay in the tab until you download the layout. For saving, your own
 layouts and editing the code, run the full version ([Quick start](#quick-start)).
 
+> **Change the yard by asking.** The yard is one JSON file. Run the full version, tell a coding agent such as
+> Claude Code to "move the dining set under the pergola", and the yard on screen follows within about two seconds.
+> [AGENTS.md](AGENTS.md) is the guide the agent reads.
+
 | Seen from above | The plan view, where you change things |
 |---|---|
 | ![The sample yard from above](docs/overview.jpg) | ![Plan view of the sample yard with the pool selected](docs/plan.jpg) |
