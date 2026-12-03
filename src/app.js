@@ -4,7 +4,7 @@ import { Renderer } from './engine/renderer.js';
 import { Environment } from './engine/environment.js';
 import { Materials } from './engine/materials.js';
 import { World } from './engine/world.js';
-import { PRESETS, chosenQuality, rememberQuality, FrameWatch } from './engine/quality.js';
+import { PRESETS, chosenQuality, rememberQuality, startPreset, FrameWatch } from './engine/quality.js';
 import { onProgress, whenIdle } from './engine/assets.js';
 import { Store } from './layout/store.js';
 import { loadPieceTypes } from './pieces/index.js';
@@ -19,7 +19,7 @@ export class App {
     this.store = new Store();
     this.scene = new THREE.Scene();
     this.choice = chosenQuality();                       // 'auto' | 'high' | 'low'
-    this.preset = PRESETS[this.choice === 'low' ? 'low' : 'high'];
+    this.preset = PRESETS[startPreset(this.choice)];
     this.modes = {};
     this.mode = null;
     this.ui = null;
@@ -90,7 +90,7 @@ export class App {
   setQuality(choice) {
     this.choice = choice;
     rememberQuality(choice);
-    this._applyPreset(PRESETS[choice === 'low' ? 'low' : 'high']);
+    this._applyPreset(PRESETS[startPreset(choice)]);
     this.renderer.pixelRatioCap = this.preset.maxPixelRatio; // undo any automatic resolution trim
     this.renderer.resize();
     this.watch.enabled = choice === 'auto';
@@ -111,6 +111,7 @@ export class App {
 
   _autoDrop(step) {
     if (step === 'resolution') { this.renderer.capPixelRatio(1); return; }
+    if (this.preset === PRESETS.low) return; // already there (a phone or tablet starts on it)
     this._applyPreset(PRESETS.low);
     this.emit('quality', { choice: this.choice, preset: 'low', auto: true });
   }

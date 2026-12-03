@@ -1,9 +1,12 @@
 // Quality presets and the automatic fallback.
-// "high" is the default. "low" is the fallback for slow graphics: 1K textures, cheaper shadows,
-// no ambient occlusion, plant cards. On "Automatic" the app steps down by itself (FrameWatch below): three
-// seconds under 48 frames a second trim the resolution, then three seconds under 40 switch to low.
+// "high" is the default; phones and tablets start on "low" (see startPreset). "low" is the fallback for slow
+// graphics: 1K textures, cheaper shadows, no ambient occlusion, plant cards. On "Automatic" the app steps down by
+// itself (FrameWatch below): three seconds under 48 frames a second trim the resolution, then three seconds under
+// 40 switch to low.
 // Texture size is the one thing that is only chosen when the page loads: switching while the app runs
 // keeps the textures already loaded, and the other size is used from the next load on.
+
+import { touchFirst } from '../device.js';
 
 export const PRESETS = {
   high: {
@@ -35,6 +38,15 @@ export const PRESETS = {
 };
 
 const KEY = 'yard.quality'; // 'high' | 'low' | 'auto'
+
+/**
+ * The preset a choice starts on: 'high' or 'low'. Automatic starts on Best, except on a phone or tablet: their
+ * graphics are slower and their memory smaller, and Best's 2K textures alone take a few hundred MB of graphics
+ * memory there. So Automatic starts them on Faster (1K textures, less to download), and only steps down from there.
+ */
+export function startPreset(choice) {
+  return choice === 'low' || (choice === 'auto' && touchFirst()) ? 'low' : 'high';
+}
 
 /** What the person chose: 'auto' (default), 'high' or 'low'. A ?q=low in the address wins. */
 export function chosenQuality() {

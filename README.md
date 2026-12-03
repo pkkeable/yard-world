@@ -26,7 +26,9 @@ layouts and editing the code, run the full version ([Quick start](#quick-start))
   measure with a tape, undo.
 - The sun follows the yard's latitude, date and clock time. Drag the slider and the shadows move.
 - Picture quality is **Best**, **Faster** or **Automatic**. Automatic trims the resolution first, then switches to
-  Faster if the frame rate stays low.
+  Faster if the frame rate stays low. On a phone or tablet it starts on Faster.
+- **On a phone**, the view from above works by touch: one finger turns, a pinch zooms. Walking needs a keyboard,
+  and changing things needs a tablet or a computer.
 
 ## Quick start
 
@@ -127,9 +129,9 @@ What keeps it fast:
 
 `npm test` validates the layouts and runs Playwright in WebKit and Chromium against a throwaway copy of
 `layouts/`: open the sample yard, walk, drag, save to disk, reload, switch quality, the automatic step down to
-Faster, the saving rules, the built site, and the frame cost above. `npm run test:clean-clone` clones the
-repository into a temporary folder, installs, and runs it all twice. The first time, get the browsers with
-`npx playwright install webkit chromium`.
+Faster, the saving rules, the built site, phones and tablets (touch emulation), and the frame cost above.
+`npm run test:clean-clone` clones the repository into a temporary folder, installs, and runs it all twice. The
+first time, get the browsers with `npx playwright install webkit chromium`.
 
 ## Credits and license
 

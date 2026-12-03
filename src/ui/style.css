@@ -18,6 +18,7 @@ html, body { margin: 0; height: 100%; overflow: hidden; background: #cfd8dc; }
 #loading .detail { margin-top: 12px; color: #8a1f11; font-size: 15px; }
 #loading .bar { height: 10px; background: #cdd5cf; border-radius: 6px; overflow: hidden; }
 #loading .bar i { display: block; height: 100%; width: 0; background: var(--accent); transition: width 0.2s; }
+#loading .pct { margin-top: 8px; font-size: 15px; color: #4a5358; font-variant-numeric: tabular-nums; }
 
 button, select, input { font: inherit; color: inherit; }
 .btn {
@@ -40,15 +41,15 @@ button, select, input { font: inherit; color: inherit; }
 .status { font-size: 15px; padding: 0 10px; max-width: 280px; min-width: 0; flex: 0 1 auto; white-space: normal; line-height: 1.25; overflow: hidden; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow-wrap: anywhere; }
 .status.warn { color: var(--warn); font-weight: 600; }
 
-.bar-bottom { position: absolute; left: 12px; bottom: 12px; display: flex; gap: 10px; align-items: flex-end; pointer-events: none; }
+.bar-bottom { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; flex-wrap: wrap-reverse; gap: 10px; align-items: flex-start; pointer-events: none; }
 .bar-bottom > * { pointer-events: auto; }
 .sun { display: flex; align-items: center; gap: 10px; padding: 8px 14px; }
 .sun input[type="range"] { width: 240px; accent-color: #d9912b; }
 .sun .time { min-width: 76px; font-variant-numeric: tabular-nums; font-weight: 600; }
 
 .hint {
-  position: absolute; left: 50%; bottom: 84px; transform: translateX(-50%); background: rgba(20, 26, 28, 0.82); color: #fff;
-  padding: 10px 18px; border-radius: 12px; font-size: 16px; text-align: center; max-width: 80vw; pointer-events: none;
+  position: absolute; left: 50%; bottom: calc(var(--bottom-bar, 50px) + 34px); transform: translateX(-50%); background: rgba(20, 26, 28, 0.82); color: #fff;
+  padding: 10px 18px; border-radius: 12px; font-size: 16px; text-align: center; width: max-content; max-width: 80vw; pointer-events: none;
 }
 .hint b { color: #ffe6a8; font-weight: 600; }
 .hint.hidden { display: none; }
@@ -57,13 +58,13 @@ button, select, input { font: inherit; color: inherit; }
   padding: 10px 18px; border-radius: 12px; font-size: 16px; pointer-events: none; transition: opacity 0.4s; max-width: 80vw; text-align: center;
 }
 .toast.hidden { opacity: 0; }
-.demo-note { position: absolute; right: 12px; bottom: 12px; font-size: 14px; background: rgba(255, 255, 255, 0.92); padding: 7px 12px; border-radius: 10px; box-shadow: var(--shadow); }
+.demo-note { margin-left: auto; font-size: 14px; background: rgba(255, 255, 255, 0.92); padding: 7px 12px; border-radius: 10px; box-shadow: var(--shadow); }
 .demo-note a { color: inherit; font-weight: 600; }
-.demo .fps { bottom: 52px; }
+.demo .fps { bottom: calc(var(--bottom-bar, 50px) + 22px); }
 .fps { position: absolute; right: 12px; bottom: 12px; font-size: 13px; background: rgba(255, 255, 255, 0.8); padding: 4px 8px; border-radius: 8px; font-variant-numeric: tabular-nums; }
 
 /* ---- edit mode */
-.edit-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: auto; user-select: none; }
+.edit-overlay { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: auto; user-select: none; touch-action: none; }
 .edit-overlay .grid1 { fill: none; stroke: rgba(255,255,255,0.13); stroke-width: 1; }
 .edit-overlay .grid5 { fill: none; stroke: rgba(255,255,255,0.32); stroke-width: 1; }
 .edit-overlay .yard { fill: none; stroke: rgba(255,255,255,0.85); stroke-width: 2; stroke-dasharray: 8 5; }
@@ -86,7 +87,7 @@ button, select, input { font: inherit; color: inherit; }
 .edit-overlay .lbl.tape-lbl { fill: #ffd2c4; font-size: 18px; }
 .edit-overlay .lbl.dim { font-size: 15px; fill: #fff; }
 
-.panel { position: absolute; top: 84px; bottom: 84px; width: 270px; overflow-y: auto; background: rgba(255,255,255,0.95); border-radius: 14px; box-shadow: var(--shadow); padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
+.panel { position: absolute; top: 84px; bottom: calc(var(--bottom-bar, 50px) + 34px); width: 270px; overflow-y: auto; background: rgba(255,255,255,0.95); border-radius: 14px; box-shadow: var(--shadow); padding: 12px 14px; display: flex; flex-direction: column; gap: 8px; }
 .panel.left { left: 12px; }
 .panel.right { right: 12px; width: 310px; }
 .panel.right.quiet { bottom: auto; }
@@ -115,3 +116,21 @@ button, select, input { font: inherit; color: inherit; }
 .group select { min-height: 40px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; font-weight: 600; }
 
 .check.est { color: var(--warn); font-size: 15px; }
+
+/* ---- a window a little too narrow for the top bar: slimmer buttons */
+@media (max-width: 1150px) {
+  .bar-top .btn { padding-left: 12px; padding-right: 12px; }
+}
+
+/* ---- a phone (ui.js sets .compact on a touch screen too small for the plan editor): the mode buttons share one
+   row, the file buttons go (there is nothing to save without the plan editor), the bottom bar wraps */
+.compact .bar-top { top: 8px; left: 8px; right: 8px; }
+.compact .bar-top .spacer, .compact .bar-top .group.file { display: none; }
+.compact .bar-top > .group:first-child { flex: 1 1 auto; min-width: 0; }
+.compact .bar-top .btn { flex: 1 1 0; min-width: 0; padding: 6px 8px; justify-content: center; text-align: center; white-space: normal; line-height: 1.15; font-size: 15px; }
+.compact .btn.unavailable { opacity: 0.55; }
+.compact .bar-bottom { left: 8px; right: 8px; bottom: 8px; gap: 8px; }
+.compact .group.sun { flex: 1 1 auto; }
+.compact .sun input[type="range"] { width: auto; flex: 1 1 auto; min-width: 80px; }
+.compact .toast { top: 76px; }
+.compact .hint { font-size: 15px; max-width: calc(100vw - 32px); }

@@ -18,8 +18,21 @@ const DEMO = import.meta.env.MODE === 'demo'; // the hosted demo: see demo.js
 const REMEMBER = 'yard.layout'; // the layout picked last time
 const canvas = document.getElementById('view');
 const loading = document.getElementById('loading');
-const bar = loading.querySelector('.bar i');
-const stopProgress = onProgress(({ pending, total }) => { bar.style.width = `${total ? Math.round(((total - pending) / total) * 100) : 0}%`; });
+// Loading progress. The app finds what it needs as it goes (the layout first, then the textures, sky and models
+// it uses), so the total grows while files arrive, and a bare done / total runs backwards (67% down to 13% on a
+// slow phone connection). The bar counts against at least FLOOR files (the sample yard loads about 50) and never
+// moves back.
+const FLOOR = 40;
+const bar = loading.querySelector('.bar');
+let shown = 0;
+const showProgress = (pct) => {
+  if (pct <= shown) return;
+  shown = pct;
+  bar.firstElementChild.style.width = `${pct}%`;
+  bar.setAttribute('aria-valuenow', String(pct));
+  loading.querySelector('.pct').textContent = `${pct}%`;
+};
+const stopProgress = onProgress(({ pending, total }) => showProgress(Math.floor(((total - pending) / Math.max(total, FLOOR)) * 100)));
 
 async function start() {
   const app = new App(canvas);
@@ -68,6 +81,7 @@ async function start() {
   installDebug(app);
   await app.settled(3);
   stopProgress();
+  showProgress(100);
   loading.classList.add('done');
   setTimeout(() => loading.remove(), 600);
 }
