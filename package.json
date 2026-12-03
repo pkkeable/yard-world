@@ -1,7 +1,7 @@
 {
   "name": "yard-world",
   "version": "0.1.0",
-  "description": "A walkable, editable 3D backyard in the browser. Realistic rendering that stays fast on integrated graphics; each yard is one JSON file.",
+  "description": "A walkable, editable 3D backyard in the browser. One JSON file, three.js, fast on integrated graphics.",
   "license": "MIT",
   "type": "module",
   "private": true,
