@@ -14,6 +14,8 @@ layouts and editing the code, run the full version ([Quick start](#quick-start))
 > Claude Code to "move the dining set under the pergola". Once the agent saves the layout file, the yard on screen
 > updates within about two seconds. [AGENTS.md](AGENTS.md) is the guide for agents.
 
+How it was reviewed, audited and tested: [How it was built](docs/HOW-IT-WAS-BUILT.md).
+
 | Seen from above | The plan view, where you change things |
 |---|---|
 | ![The sample yard from above](docs/overview.jpg) | ![Plan view of the sample yard with the pool selected](docs/plan.jpg) |
